@@ -1,0 +1,13 @@
+// `React.X` without a React import resolves to the global namespace from @types/react, so no import rule sees it.
+// A file that imports React by default is allowed (ADR-033).
+language js
+
+or {
+	TsQualifiedName(),
+	JsStaticMemberExpression()
+} as $n where {
+	$n <: r"React\.[\s\S]*",
+	$n <: within JsModule() as $m,
+	$m <: not r"[\s\S]*import (?:type )?React from 'react'[\s\S]*",
+	register_diagnostic(span=$n, message="Import names from react directly: this file has no React import.")
+}

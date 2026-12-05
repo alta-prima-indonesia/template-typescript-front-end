@@ -1,0 +1,56 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Environment variables files
+.env
+.env.*
+!.env.example
+
+# Certificate (next dev --experimental-https)
+*.pem
+certificates/
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Generated reports (next:info, unused)
+/info.txt
+/knip-report.txt
+
+# Playwright MCP snapshots and console logs
+.playwright-mcp/
+
+# Playwright Test output
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Claude Code (personal settings)
+.claude/settings.local.json

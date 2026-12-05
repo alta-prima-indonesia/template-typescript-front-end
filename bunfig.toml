@@ -1,0 +1,34 @@
+# bunfig.toml — Next.js 16 + React 19 + Tailwind CSS 4 + shadcn/ui
+# Ref: https://bun.com/docs/runtime/bunfig
+
+# Disable anonymous crash reports
+telemetry = false
+
+[install]
+# Strict pnpm-style layout; undeclared deps are not importable (declare what tooling resolves from the root, e.g. @types/node for Next.js)
+linker = "isolated"
+# No global store: it turns node_modules/.bun/* into symlinks into ~/.bun/install/cache, outside the project root.
+# Turbopack does not resolve modules through symlinks that leave the root (Can't resolve 'react', '@swc/helpers/...'),
+# and `bun pm cache rm` would leave every link dangling. Packages are copied into node_modules/.bun instead
+globalStore = false
+# Install peer deps (default)
+peer = true
+# Text lockfile (bun.lock), diffable in PRs
+saveTextLockfile = true
+# Max parallel lifecycle scripts
+concurrentScripts = 4
+# No runtime auto-install when node_modules is missing; require `bun install`
+auto = "disable"
+# Supply-chain guard: reject versions published < 3 days ago (seconds); also applies to `bun update --latest`
+minimumReleaseAge = 259200
+minimumReleaseAgeExcludes = []
+
+[run]
+# Alias `node` -> `bun` for scripts and bins (next, tsc), so `bun run` needs no `--bun`; matches Docker runtime (oven/bun, no node)
+bun = true
+# Exit when parent exits; kill all descendants on exit
+noOrphans = true
+
+[test]
+# Unit tests live next to the code (src/**/*.test.ts); e2e/*.spec.ts belongs to Playwright, not bun test
+root = "src"

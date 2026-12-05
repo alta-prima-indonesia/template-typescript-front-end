@@ -1,0 +1,496 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
+	"assist": {
+		"actions": {
+			"source": {
+				"noDuplicateClasses": "on",
+				"organizeImports": {
+					"level": "on",
+					"options": {
+						"groups": [
+							[
+								{
+									"source": ":NODE:",
+									"type": false
+								},
+								{
+									"source": ":PACKAGE_WITH_PROTOCOL:",
+									"type": false
+								},
+								{
+									"source": ":PACKAGE:",
+									"type": false
+								}
+							],
+							":BLANK_LINE:",
+							[
+								{
+									"source": ":ALIAS:",
+									"type": false
+								},
+								{
+									"source": ":PATH:",
+									"type": false
+								}
+							],
+							":BLANK_LINE:",
+							{
+								"type": true
+							}
+						],
+						"identifierOrder": "lexicographic",
+						"sortBareImports": true
+					}
+				},
+				"useSortedAttributes": "on",
+				"useSortedEnumMembers": "on",
+				"useSortedInterfaceMembers": "on",
+				"useSortedKeys": "on",
+				"useSortedPackageJson": "on",
+				"useSortedProperties": "on",
+				// "useSortedSelectionSet": "on", // GraphQL: not used
+				"useSortedTypeFields": "on"
+			}
+		},
+		"enabled": true,
+		"includes": [
+			"src/**/*.{ts,tsx,mts,cts,js,jsx,mjs,cjs,json,css}",
+			"**/*.{json,md,js,mjs,cjs}"
+		]
+	},
+	"css": {
+		"formatter": {
+			"delimiterSpacing": false,
+			"enabled": true,
+			"indentStyle": "tab",
+			"indentWidth": 1,
+			"lineEnding": "lf",
+			"lineWidth": 180,
+			"quoteStyle": "single",
+			"trailingNewline": true
+		},
+		"linter": {
+			"enabled": true
+		},
+		"parser": {
+			"tailwindDirectives": true
+		}
+	},
+	"files": {
+		"ignoreUnknown": true,
+		"includes": [
+			"**",
+			"!**/node_modules",
+			"!**/.git",
+			"!**/.next",
+			"!**/public",
+			"!**/*.d.ts",
+			"!**/package-lock.json",
+			"!**/pnpm-lock.yaml",
+			"!**/pnpm-workspace.yaml"
+		]
+	},
+	"formatter": {
+		"attributePosition": "multiline",
+		"bracketSameLine": true,
+		"bracketSpacing": true,
+		"delimiterSpacing": false,
+		"enabled": true,
+		"expand": "always",
+		"indentStyle": "tab",
+		"indentWidth": 1,
+		"lineEnding": "lf",
+		"lineWidth": 180,
+		"trailingNewline": true
+	},
+	"javascript": {
+		"formatter": {
+			"arrowParentheses": "always",
+			"attributePosition": "multiline",
+			"bracketSameLine": true,
+			"bracketSpacing": true,
+			"delimiterSpacing": false,
+			"enabled": true,
+			"indentStyle": "tab",
+			"indentWidth": 1,
+			"jsxQuoteStyle": "double",
+			"lineEnding": "lf",
+			"lineWidth": 180,
+			"operatorLinebreak": "after",
+			"quoteProperties": "asNeeded",
+			"quoteStyle": "single",
+			"semicolons": "asNeeded",
+			"trailingCommas": "all",
+			"trailingNewline": true
+		},
+		"linter": {
+			"enabled": true
+		}
+	},
+	"json": {
+		"formatter": {
+			"bracketSpacing": true,
+			"delimiterSpacing": false,
+			"enabled": true,
+			"indentStyle": "tab",
+			"indentWidth": 1,
+			"lineEnding": "lf",
+			"lineWidth": 180,
+			"trailingCommas": "none",
+			"trailingNewline": true
+		}
+	},
+	"linter": {
+		"includes": [
+			"**/*.{ts,tsx,css}",
+			"biome.jsonc"
+		],
+		"rules": {
+			"a11y": {
+				"noAccessKey": "error",
+				"noAmbiguousAnchorText": "error",
+				"noAriaHiddenOnFocusable": "error",
+				"noAriaUnsupportedElements": "error",
+				"noAutofocus": "error",
+				"noDistractingElements": "error",
+				"noHeaderScope": "error",
+				"noInteractiveElementToNoninteractiveRole": "error",
+				"noLabelWithoutControl": "error",
+				"noNoninteractiveElementToInteractiveRole": "error",
+				"noNoninteractiveTabindex": "error",
+				"noPositiveTabindex": "error",
+				"noRedundantAlt": "error",
+				"noRedundantRoles": "error",
+				"noStaticElementInteractions": "error",
+				"noSvgWithoutTitle": "error",
+				"useAltText": "error",
+				"useAnchorContent": "error",
+				"useAriaActivedescendantWithTabindex": "error",
+				"useAriaPropsForRole": "error",
+				"useAriaPropsSupportedByRole": "error",
+				"useButtonType": "error",
+				"useFocusableInteractive": "error",
+				"useGenericFontNames": "error",
+				"useHeadingContent": "error",
+				"useHtmlLang": "error",
+				"useIframeTitle": "error",
+				"useKeyWithClickEvents": "error",
+				"useKeyWithMouseEvents": "error",
+				"useMediaCaption": "error",
+				"useSemanticElements": "error",
+				"useValidAnchor": "error",
+				"useValidAriaProps": "error",
+				"useValidAriaRole": "error",
+				"useValidAriaValues": "error",
+				"useValidAutocomplete": "error",
+				"useValidLang": "error"
+			},
+			"complexity": {
+				"noAdjacentSpacesInRegex": "error",
+				"noArguments": "error",
+				"noBannedTypes": "error",
+				"noCommaOperator": "error",
+				"noEmptyTypeParameters": "error",
+				"noExtraBooleanCast": "error",
+				"noFlatMapIdentity": "error",
+				"noImportantStyles": "error",
+				"noStaticOnlyClass": "error",
+				"noThisInStatic": "error",
+				"noUselessCatch": "error",
+				"noUselessConstructor": "error",
+				"noUselessContinue": "error",
+				"noUselessEmptyExport": "error",
+				"noUselessEscapeInRegex": "error",
+				"noUselessFragments": "error",
+				"noUselessLabel": "error",
+				"noUselessLoneBlockStatements": "error",
+				"noUselessRename": "error",
+				"noUselessStringRaw": "error",
+				"noUselessSwitchCase": "error",
+				"noUselessTernary": "error",
+				"noUselessThisAlias": "error",
+				"noUselessTypeConstraint": "error",
+				"noUselessUndefinedInitialization": "error",
+				"useArrowFunction": "error",
+				"useDateNow": "error",
+				"useFlatMap": "error",
+				"useIndexOf": "error",
+				"useLiteralKeys": "error",
+				"useNumericLiterals": "error",
+				"useOptionalChain": "error",
+				"useRegexLiterals": "error",
+				"useSimpleNumberKeys": "error"
+			},
+			"correctness": {
+				"noChildrenProp": "error",
+				"noConstAssign": "error",
+				"noConstantCondition": "error",
+				"noConstantMathMinMaxClamp": "error",
+				"noConstructorReturn": "error",
+				"noDuplicateArgumentNames": "error",
+				"noDuplicateAttributes": "error",
+				"noDuplicateEnumValueNames": "error",
+				"noDuplicateInputFieldNames": "error",
+				"noDuplicateVariableNames": "error",
+				"noEmptyCharacterClassInRegex": "error",
+				"noEmptyPattern": "error",
+				"noGlobalObjectCalls": "error",
+				"noInnerDeclarations": "error",
+				"noInvalidBuiltinInstantiation": "error",
+				"noInvalidConstructorSuper": "error",
+				"noInvalidDirectionInLinearGradient": "error",
+				"noInvalidGridAreas": "error",
+				"noInvalidPositionAtImportRule": "error",
+				"noInvalidUseBeforeDeclaration": "error",
+				"noMissingVarFunction": "error",
+				"noNonoctalDecimalEscape": "error",
+				"noPrecisionLoss": "error",
+				"noRenderReturnValue": "error",
+				"noRestrictedElements": {
+					"level": "error",
+					"options": {
+						"elements": {
+							"a": "Use `Link` from `next/link` (internal and external links).",
+							"img": "Use `Image` from `next/image`."
+						}
+					}
+				},
+				"noSelfAssign": "error",
+				"noSetterReturn": "error",
+				"noStringCaseMismatch": "error",
+				"noSwitchDeclarations": "error",
+				"noUndeclaredDependencies": "error",
+				"noUnknownFunction": "error",
+				"noUnknownMediaFeatureName": "error",
+				"noUnknownProperty": "error",
+				"noUnknownPseudoClass": "error",
+				"noUnknownPseudoElement": "error",
+				"noUnknownTypeSelector": "error",
+				"noUnknownUnit": "error",
+				"noUnmatchableAnbSelector": "error",
+				"noUnreachable": "error",
+				"noUnreachableSuper": "error",
+				"noUnsafeFinally": "error",
+				"noUnsafeOptionalChaining": "error",
+				"noUnusedFunctionParameters": "error",
+				"noUnusedImports": "error",
+				"noUnusedLabels": "error",
+				"noUnusedPrivateClassMembers": "error",
+				"noUnusedVariables": {
+					"level": "error",
+					"options": {
+						"ignoreRestSiblings": true
+					}
+				},
+				"noVoidElementsWithChildren": "error",
+				"noVoidTypeReturn": "error",
+				"useExhaustiveDependencies": "error",
+				"useHookAtTopLevel": "error",
+				"useInlineScriptId": "error",
+				"useIsNan": "error",
+				"useJsxKeyInIterable": "error",
+				"useLoneAnonymousOperation": "error",
+				"useParseIntRadix": "error",
+				"useValidForDirection": "error",
+				"useValidTypeof": "error",
+				"useYield": "error"
+			},
+			"nursery": {
+				"noFloatingPromises": "error",
+				"noMisusedPromises": "error",
+				"useTailwindShorthandClasses": "error",
+				"useTailwindSortedClasses": {
+					"fix": "safe",
+					"level": "error"
+				}
+			},
+			"performance": {
+				"noAccumulatingSpread": "error",
+				"noDynamicNamespaceImportAccess": "error",
+				"noNamespaceImport": "error",
+				"noUnwantedPolyfillio": "error",
+				"useGoogleFontPreconnect": "error"
+			},
+			"preset": "none",
+			"security": {
+				"noBlankTarget": "error",
+				"noDangerouslySetInnerHtml": "error",
+				"noDangerouslySetInnerHtmlWithChildren": "error",
+				"noGlobalEval": "error",
+				"noScriptUrl": "error"
+			},
+			"style": {
+				"noDefaultExport": "error",
+				"noDescendingSpecificity": "error",
+				"noHeadElement": "error",
+				"noNonNullAssertion": "warn",
+				"noRestrictedImports": {
+					"level": "error",
+					"options": {
+						"paths": {
+							"react": {
+								"importNames": [
+									"*"
+								],
+								"message": "Do not use a namespace import from react. Import names directly."
+							}
+						}
+					}
+				},
+				"useArrayLiterals": "error",
+				"useBlockStatements": "error",
+				"useConsistentArrayType": {
+					"level": "error",
+					"options": {
+						"syntax": "shorthand"
+					}
+				},
+				"useConsistentTypeDefinitions": {
+					"level": "error",
+					"options": {
+						"style": "type"
+					}
+				},
+				"useConst": "error",
+				"useDeprecatedReason": "error",
+				"useExponentiationOperator": "error",
+				"useExportType": "error",
+				"useImportType": "error",
+				"useLiteralEnumMembers": "error",
+				"useNodejsImportProtocol": "error",
+				"useSelfClosingElements": "error",
+				"useShorthandAssign": "error",
+				"useShorthandFunctionType": "error",
+				"useTemplate": "error"
+			},
+			"suspicious": {
+				"noApproximativeNumericConstant": "error",
+				"noArrayIndexKey": "off", // Owner decision: index keys are not treated as a problem in this project
+				"noAssignInExpressions": "error",
+				"noAsyncPromiseExecutor": "error",
+				"noBiomeFirstException": "error",
+				"noCatchAssign": "error",
+				"noClassAssign": "error",
+				"noCommentText": "error",
+				"noCompareNegZero": "error",
+				"noConfusingLabels": "error",
+				"noConfusingVoidType": "error",
+				"noConsole": {
+					"level": "warn",
+					"options": {
+						"allow": [
+							"warn",
+							"error",
+							"info",
+							"table"
+						]
+					}
+				},
+				"noConstEnum": "error",
+				"noControlCharactersInRegex": "error",
+				"noDebugger": "error",
+				"noDeprecatedMediaType": "error",
+				"noDocumentCookie": "error",
+				"noDocumentImportInPage": "error",
+				"noDoubleEquals": "error",
+				"noDuplicateAtImportRules": "error",
+				"noDuplicateCase": "error",
+				"noDuplicateClassMembers": "error",
+				"noDuplicateCustomProperties": "error",
+				"noDuplicateElseIf": "error",
+				"noDuplicateEnumValues": "error",
+				"noDuplicateFontNames": "error",
+				"noDuplicateJsxProps": "error",
+				"noDuplicateObjectKeys": "error",
+				"noDuplicateParameters": "error",
+				"noDuplicateProperties": "error",
+				"noDuplicateSelectorsKeyframeBlock": "error",
+				"noEmptyBlock": "error",
+				"noEmptyInterface": "error",
+				"noExplicitAny": "warn",
+				"noExtraNonNullAssertion": "error",
+				"noFallthroughSwitchClause": "error",
+				"noFunctionAssign": "error",
+				"noGlobalAssign": "error",
+				"noGlobalIsFinite": "error",
+				"noGlobalIsNan": "error",
+				"noHeadImportInDocument": "error",
+				"noImplicitAnyLet": "error",
+				"noImportAssign": "error",
+				"noImportantInKeyframe": "error",
+				"noImportCycles": "error",
+				"noIrregularWhitespace": "error",
+				"noLabelVar": "error",
+				"noMisleadingCharacterClass": "error",
+				"noMisleadingInstantiator": "error",
+				"noMisrefactoredShorthandAssign": "error",
+				"noNonNullAssertedOptionalChain": "error",
+				"noOctalEscape": "error",
+				"noProto": "error",
+				"noPrototypeBuiltins": "error",
+				"noQuickfixBiome": "error",
+				"noRedeclare": "error",
+				"noRedundantUseStrict": "error",
+				"noSelfCompare": "error",
+				"noShadowRestrictedNames": "error",
+				"noShorthandPropertyOverrides": "error",
+				"noSparseArray": "error",
+				"noSuspiciousSemicolonInJsx": "error",
+				"noTemplateCurlyInString": "error",
+				"noThenProperty": "error",
+				"noTsIgnore": "error",
+				"noUnknownAtRules": "error",
+				"noUnsafeDeclarationMerging": "error",
+				"noUnsafeNegation": "error",
+				"noUselessEscapeInString": "error",
+				"noUselessRegexBackrefs": "error",
+				"noVar": "error",
+				"noWith": "error",
+				"useAdjacentOverloadSignatures": "error",
+				"useBiomeIgnoreFolder": "error",
+				"useDefaultSwitchClauseLast": "error",
+				"useGetterReturn": "error",
+				"useGoogleFontDisplay": "error",
+				"useIsArray": "error",
+				"useIterableCallbackReturn": "error",
+				"useNamespaceKeyword": "error"
+			}
+		}
+	},
+	"overrides": [
+		{
+			"assist": {
+				"actions": {
+					"source": {
+						"useSortedKeys": "off"
+					}
+				}
+			},
+			"includes": [
+				"package.json"
+			]
+		},
+		{
+			"includes": [
+				"src/app/**",
+				"src/proxy.ts",
+				"*.config.ts"
+			],
+			"linter": {
+				"rules": {
+					"style": {
+						"noDefaultExport": "off"
+					}
+				}
+			}
+		}
+	],
+	"plugins": [
+		"./biome/no-global-react-namespace.grit"
+	],
+	"vcs": {
+		"clientKind": "git",
+		"enabled": true,
+		"useIgnoreFile": true
+	}
+}
